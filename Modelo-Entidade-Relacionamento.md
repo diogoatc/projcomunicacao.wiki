@@ -1,1 +1,1 @@
-![MER](https://raw.githubusercontent.com/diogoatc/projcomunicacao/master/Mockups/projcomunicacao_UML.png)
+![MER](https://github.com/diogoatc/projcomunicacao/blob/master/Mockups/projcomunicacao_UML.png)
